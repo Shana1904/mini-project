@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2097","Handle Rediff Registration Simply","chromium","2026-03-11","passed","2026-03-11","","mini_Project_shanawaz_DropDown.spec.ts","",""
+"","9272","Handle Dropdown and Registration Requirements","chromium","2026-03-13","passed","2026-03-13","Rediff Registration Suite","mini_Project_shanawaz_DropDown.spec.ts","",""
+"","11516","Handle Rediff Dropdown and Registration","chromium","2026-03-13","passed","2026-03-13","","mini_Project_shanawaz_DropDown.spec.ts","",""
+"","11889","Handle Dropdown, Assertions and Proof of Execution","chromium","2026-03-25","passed","2026-03-25","Rediff Registration Automation Suite","mini_Project_shanawaz_DropDown.spec.ts","",""
+"","9891","Handle Rediff Dropdown and Registration","chromium","2026-03-10","passed","2026-03-10","","shanawaz_DropDown.spec.ts","",""
